@@ -6,21 +6,19 @@
 
 ## Installation requirements
 
-This plugin is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+. {{Modify version numbers as needed!}}
+This plugin is developed and tested against WordPress 4.9.7+ and PHP 5.3.x+.
 
 While this plugin should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
 
 ### Required plugins
-These plugins *must* be activated for {{My Project}} to function properly.
+These plugins *must* be activated for UCF RSS Feed Plugin to function properly.
 
-{{Bulleted list of required plugins + links to readmes/documentation here}}
+- n/a
 
 ### Supported plugins
-The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with {{My Project}}.
+The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with UCF RSS Feed Plugin.
 
-For more information on how these plugins are extended in {{My Project}}, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
-
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+- n/a
 
 -----
 
@@ -36,7 +34,7 @@ Before getting started: make sure you've satisfied all the [installation require
 
     - **via standard (manual) installation**
 
-      Download the plugin .zip file here: [https://github.com/UCF/{{My-Project}}/archive/master.zip](https://github.com/UCF/{{My-Project}}/archive/master.zip)
+      Download the plugin .zip file here: [https://github.com/UCF/UCF-RSS-Feed-Plugin/archive/master.zip](https://github.com/UCF/UCF-RSS-Feed-Plugin/archive/master.zip)
 
       Unzip and upload the plugin files to your WordPress instance's `wp-content/plugins/` directory.
 
@@ -46,13 +44,13 @@ Before getting started: make sure you've satisfied all the [installation require
 
     - **via [WP-CLI](http://wp-cli.org/)**
 
-      `$ wp plugin install https://github.com/UCF/{{My-Project}}/archive/master.zip`
+      `$ wp plugin install https://github.com/UCF/UCF-RSS-Feed-Plugin/archive/master.zip`
 
       See the [WP-CLI docs](https://developer.wordpress.org/cli/commands/plugin/install/) for more information.
 
-2. Activate the plugin: from your site's admin, click "Plugins" in the admin menu, find {{My Project}} in the list of plugins, and click "Activate".
+2. Activate the plugin: from your site's admin, click "Plugins" in the admin menu, find UCF RSS Feed Plugin in the list of plugins, and click "Activate".
 
-3. Configure the plugin: Navigate to Settings > {{My Project}}{{Update this path as necessary!!}}, and update any default plugin settings as necessary for your site.  See the [[plugin settings docs|Settings]] for detailed information on available options.
+3. Configure the plugin: Navigate to Settings > UCF RSS Feeds, and update any default plugin settings as necessary for your site.  See the [[plugin settings docs|Settings]] for detailed information on available options.
 
 That's it! Now you're ready to start using this plugin.
 

@@ -1,37 +1,12 @@
-## Navigation
-- [{{Setting section 1}}](#{{setting-section-1}})
-- [{{Setting section 2}}](#{{setting-section-2}})
+## General Settings
 
------
+### Include Default CSS
+**Default**: true (checked)
 
-## {{Setting section 1}}
+When this checkbox is checked, the plugin's provided stylesheet will be included on pages that use the `[rss-feed]` shortcode.  Only disable this checkbox if your theme provides custom styles for all available feed layouts.
 
-### {{Setting A}}
-**Default**: {{default value}}
+### Fallback Image
 
-{{Add field description and anything else that's notable about this setting}}
+**Default**: (none)
 
-### {{Setting B}}
-
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
------
-
-## {{Setting section 2}}
-
-### {{Setting C}}
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
-### {{Setting D}}
-
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
------
-
-{{Edit available sections and settings under each as necessary!}}
+(Optional) Image to display when a feed item doesn't have an image. Only used on layouts that can display feed item images.

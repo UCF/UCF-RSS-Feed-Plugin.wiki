@@ -1,5 +1,3 @@
-{{Modify this list as necessary for your wiki!}}
-
 # Overview
 
 [[Home]]
@@ -8,11 +6,9 @@
 
 [[Layouts]]
 
-[[Plugin Extensions and Overrides]]
-
 [[Settings]]
 
-[[Shortcodes]]
+[[Shortcode]]
 
 
 # For Developers
