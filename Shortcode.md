@@ -1,4 +1,4 @@
-This plugin includes the [shortcodes](https://codex.wordpress.org/shortcode) noted below, which you can add to your post content to display {{what?}} dynamically.
+This plugin includes the [shortcodes](https://codex.wordpress.org/shortcode) noted below, which you can add to your post content to display feeds dynamically.
 
 
 ## `[rss-feed]`
