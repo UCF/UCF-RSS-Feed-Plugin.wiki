@@ -19,7 +19,6 @@ Filters are the primary means of creating and editing layouts in this plugin.  F
 ### Other hooks
 - [`ucf_rss_style_deps`](#ucf_rss_style_deps)
 - [`ucf_rss_get_layouts`](#ucf_rss_get_layouts)
-- [`ucf_rss_has_shortcode`](#ucf_rss_has_shortcode)
 
 -----
 
